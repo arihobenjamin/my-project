@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+/* Footer specific styling */
+footer {
+    background-color: #333; /* Dark background */
+    color: white; /* White text */
+    text-align: center; /* Center align content */
+    padding: 20px 0; /* Some padding top and bottom */
+    width: 100%; /* Full width */
+    /* If you want a fixed footer at the very bottom of the viewport: */
+    /* position: fixed; */
+    /* bottom: 0; */
+}
+
+.footer-content ul {
+    list-style-type: none; /* Remove bullet points */
+    padding: 0;
+}
+
+.footer-content ul li {
+    display: inline; /* Display links inline */
+    margin: 0 10px;
+}
+
+.footer-content a {
+    color: #4da6ff; /* Link color */
+    text-decoration: none; /* Remove underlines from links */
+}

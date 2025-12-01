@@ -1,0 +1,39 @@
+<!Doctype html>
+<html>
+	<head>
+		<title="i'm a tooltip">myself</title>
+	</head>
+		<body>
+			<h3>This is a page about Samuel</h3>
+			<p>loVE GOD with all your heart and mind</p>
+		<h4>hobbies</h4>
+		<ul>
+		<li>Bibling</li>
+		<li>coding</li>
+		<li>Scrabbing</li>
+		</ul>
+
+		<table>
+			<thead>
+				<tr>
+			<td>Name</td>
+			<td>Department</td>
+			<td>Position</td>
+				</tr>
+			</thead>
+		<tbody>
+		<tr>
+		<td>Ariho</td>
+		<td>Procurement</td>
+		<td>O.A</td>
+		</tr>
+		<tr>
+		<td>Ken</td>
+		<td>Finance</td>
+		<td>Accountant</td>
+		</tr>
+		<tbody>
+	<table>
+	</body>
+	<footer> All copyright belongs to me</footer>
+<html>

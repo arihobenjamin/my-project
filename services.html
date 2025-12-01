@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewpoint", content="width=device-width", initial-scale=1>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+		<link rel="stylesheet" href="file:///C:/Users/ADMIN/Desktop/business/styles/CSS/navbar.css">
+		<link rel="stylesheet" href="file:///C:/Users/ADMIN/Desktop/business/styles/CSS/carousel.css">
+		<link rel="stylesheet" href="footer.css">
+
+		<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #2c3e50;
+        }
+
+        .section-title h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: #7f8c8d;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-header {
+            padding: 25px 25px 15px;
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+        }
+
+        .card-header h2 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .card-header p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .card-body {
+            padding: 25px;
+            flex-grow: 1;
+        }
+
+        .card-body p {
+            color: #555;
+            margin-bottom: 20px;
+            font-size: 1rem;
+        }
+
+        .learn-more {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .learn-more:hover {
+            background-color: #2980b9;
+        }
+
+        /* Color variations for different service cards */
+        .web-dev .card-header {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+        }
+
+        .mobile-dev .card-header {
+            background: linear-gradient(135deg, #9b59b6, #8e44ad);
+        }
+
+        .graphic-design .card-header {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-title h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+
+		<title>Business Page</title>
+		</head>
+	<body>
+	
+	<div class="navbar">
+		<a href="project.html" href="#"><i class="fa fa-fw fa-home">
+		</i>Home</a>
+		<a class="active"><i class="fa fa-fw fa-search"></i> Services</a>
+		<a href="contact.html"><i class="fa fa-fw fa-envelope"></i> Contact</a>
+		<a href="Location.html"><i class="fa fa-fw fa-user"></i>Location</a>
+	</div>
+	
+
+<div class="container">
+        <div class="section-title">
+            <h1>Our Services</h1>
+            <p>We provide all your diary and beef products that will sooth your nutritional needs. We provide high quality and clean cattle milk, that comes in a variety of consumer preferance such as vanilla, Strawberry, plain and yorgut. We also prode high quality fresh beef from our farm that will leave you satisfied due to its tender and african broothed to a highly balance and satisfying taste. We also synthesize animal skill, which is key to other mechandise like shoe companies, cultural and entertainment companies. </p>
+        </div>
+        
+        <div class="services-grid">
+            <!-- Milk products -->
+            <div class="service-card web-dev">
+                <div class="card-header">
+                    <h2>MILK PRODUCTS</h2>
+                   
+                </div>
+                <div class="card-body">
+                    <p>We Offer Clean and affordable Milk, rich in potassium which helps maintain healthy blood pressure levels and reduces risk of cardiovascular diseases, Packed with calcium and vitamin D for developing and maintaining strong bones and teeth at every age and High-quality protein helps build and repair muscle tissue, perfect for active lifestyles and growing children. Handcrafted cheeses aged to perfection. From creamy brie to sharp cheddar, we have something for every palate. Creamy, probiotic-rich yogurt available in natural and fruit flavors. Perfect for breakfast or a healthy snack.</p>
+                    <a href="#" class="learn-more">learn more</a>
+                </div>
+            </div>
+            
+            <!-- Beef Products -->
+            <div class="service-card mobile-dev">
+                <div class="card-header">
+                    <h2>BEEF PRODUCTS</h2>
+                    </div>
+                <div class="card-body">
+                    <p>At Ikamiro farm, its our responsibility is provide high quality beef products, Packed with high-quality protein, iron, zinc, and B vitamins essential for energy production and overall health. Excellent source of complete protein with all essential amino acids for muscle growth and repair. Our cattle are raised on pasture-based systems that respect animal welfare and the environment. Rich in omega-3 fatty acids and choline which support cognitive function and nervous system health. Perfectly marbled ribeye, sirloin, and filet mignon steaks, aged to perfection for exceptional tenderness and flavor. Freshly ground beef from premium cuts, perfect for burgers, meatballs, and your favorite recipes.	</p>
+                    <a href="#" class="learn-more">learn more</a>
+                </div>
+            </div>
+            
+            <!-- Animal Skin Products -->
+            <div class="service-card graphic-design">
+                <div class="card-header">
+                    <h2>Animal Skin Products</h2>
+                   
+                </div>
+                <div class="card-body">
+                    <p>For generations, our artisans have transformed premium animal skins into exquisite footwear and cultural products that tell stories of tradition, identity, and craftsmanship. Each product is meticulously crafted by skilled artisans using traditional techniques passed down through generations. We use only sustainably and ethically sourced animal skins, honoring both the animals and traditional practices. Soft-soled footwear made from deerskin or buffalo hide, traditionally worn by Indigenous peoples of East Africa. Traditional garments including leather vests, ceremonial dresses, and cultural accessories with authentic designs. Hand-tooled leather bags, belts, and jewelry that incorporate traditional symbols and craftsmanship techniques.</p>
+                    <a href="services.html" class="learn-more">learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+		
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; <span id="year"></span> IKAMIRO LTD. All Rights Reserved.</p>
+            <p>Contact: <a href="mailto:info@ikamiro.com">info@yourcompany.com</a></p>
+            <ul>
+                <li><a href="/terms">Terms of Service</a></li>
+                <li><a href="/privacy">Privacy Policy</a></li>
+                <li><a href="/sitemap">Sitemap</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript to automatically update the copyright year
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
+ 
